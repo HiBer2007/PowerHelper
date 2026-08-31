@@ -1,0 +1,6 @@
+build/
+build_*/
+vcpkg_installed/
+.vs/
+CMakeLists.txt.user
+*.user

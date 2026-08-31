@@ -1,0 +1,6 @@
+[submodule "CrashTrackerHandleLib"]
+	path = CrashTrackerHandleLib
+	url = git@github.com:HiBer2007/CrashTrackerHandleLibCPP.git
+[submodule "CommonLoggerCPP"]
+	path = CommonLoggerCPP
+	url = git@github.com:HiBer2007/CommonLoggerCPP.git
